@@ -1,0 +1,19 @@
+Your selected colors:
+
+    Text: #022021 - rgb(2, 32, 33) - hsl(182, 89%, 7%)
+    Background: #f6f6f6 - rgb(246, 246, 246) - hsl(0, 0%, 96%)
+    Primary: #15586f - rgb(21, 88, 111) - hsl(195, 68%, 26%)
+    Secondary: #75b1bd - rgb(117, 177, 189) - hsl(190, 35%, 60%)
+    Accent: #27859a - rgb(39, 133, 154) - hsl(191, 60%, 38%)
+
+--linearPrimarySecondary: linear-gradient(#15586f, #75b1bd);
+--linearPrimaryAccent: linear-gradient(#15586f, #27859a);
+--linearSecondaryAccent: linear-gradient(#75b1bd, #27859a);
+--radialPrimarySecondary: radial-gradient(#15586f, #75b1bd);
+--radialPrimaryAccent: radial-gradient(#15586f, #27859a);
+--radialSecondaryAccent: radial-gradient(#75b1bd, #27859a);
+
+
+Realtime Colors link for selected colors: https://www.realtimecolors.com/dashboard?colors=022021-f6f6f6-15586f-75b1bd-27859a&fonts=Forum-Cormorant%20Garamond
+
+Thanks for using RealtimeColors.com!
