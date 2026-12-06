@@ -1,7 +1,33 @@
-node_modules
-dist
-.vite
+# Environment & secrets
 .env
-.env.*
+.env.local
+.env.*.local
+.env.development
+.env.production
+*.pem
+*.key
+*.cert
+*secret*
+*credentials*
+supabase/.temp/
+
+# Dependencies & build outputs
+node_modules/
+.next/
+out/
+dist/
+build/
+.vercel/
+.turbo/
+.vite/
+coverage/
+*.tsbuildinfo
+
+# Logs & OS/IDE files
 *.log
+npm-debug.log*
 .DS_Store
+Thumbs.db
+.vscode/*
+!.vscode/extensions.json
+.idea/
